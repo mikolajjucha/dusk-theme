@@ -1,0 +1,27 @@
+{
+  "name": "dusk",
+  "version": "1.0.0",
+  "description": "A calm theme for Claude that follows the time of day: muted paper by day, violet at dusk, amber phosphor at night, with an accent color for each project.",
+  "author": {
+    "name": "mikolajjucha",
+    "url": "https://github.com/mikolajjucha"
+  },
+  "homepage": "https://github.com/mikolajjucha/dusk-theme",
+  "repository": "https://github.com/mikolajjucha/dusk-theme",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "dark",
+    "retro",
+    "terminal",
+    "time-of-day"
+  ],
+  "userConfig": {
+    "projects": {
+      "type": "string",
+      "title": "Project colors",
+      "description": "Comma-separated text=color pairs, such as my-app=green, api=blue. A session whose folder path contains the text takes that accent. Colors: green, blue, teal, violet, rose, amber.",
+      "default": ""
+    }
+  }
+}

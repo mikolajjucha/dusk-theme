@@ -1,0 +1,13 @@
+{
+  "name": "dusk-theme",
+  "description": "Dusk, a calm time-of-day theme for Claude.",
+  "owner": {
+    "name": "mikolajjucha"
+  },
+  "plugins": [
+    {
+      "name": "dusk",
+      "source": "./"
+    }
+  ]
+}
