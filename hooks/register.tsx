@@ -105,18 +105,13 @@ const apply = async ($: EngineInterface, force = false) => {
   if (!force && key === lastKey) return L
   lastKey = key
 
-  let set
   try {
-    set = await $.theme.set(look)
+    await $.theme.set(look)
   } catch (error) {
     $.ui.log(String(error))
-    set = await $.theme.set(base)
+    await $.theme.set(base)
   }
-  // No status line message: when no window is attached the theme simply
-  // waits and draws once one is. The reason goes to the log alone.
-  if (!set.isDrawn) {
-    $.ui.log(`dusk: ${set.reason}`)
-  }
+  // Says nothing when no window is attached: the theme waits and draws once one is.
   return L
 }
 
