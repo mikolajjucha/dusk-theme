@@ -136,7 +136,6 @@ export const lookAt = (minute, root, projects = []) => {
   if (project) roles.accent = project[mode]
   const accent = roles.accent
 
-  const s1 = anchors['surface-1']
   const s2 = anchors['surface-2']
   const t1 = anchors['text-primary']
   const dark = mode === 'dark'
@@ -144,8 +143,10 @@ export const lookAt = (minute, root, projects = []) => {
   // The chat's background is the app's own color (surface-0).
   const backdrop = { color: 'surface-0' }
 
-  const assistantBg = dark ? s1 : s2
-  const userBg = mix(dark ? s2 : s1, accent, dark ? 0.1 : 0.08)
+  // Cards sit close to the background, so they read as a soft lift, not a box.
+  const s0 = anchors['surface-0']
+  const assistantBg = mix(s0, s2, dark ? 0.5 : 0.55)
+  const userBg = mix(assistantBg, accent, dark ? 0.09 : 0.08)
 
   // One color across the whole app: sidebar, side panels, the band under the
   // prompt and the chat share one shade. Messages take their backgrounds from
@@ -165,12 +166,7 @@ export const lookAt = (minute, root, projects = []) => {
       heading: dark ? mix(accent, t1, 0.25) : mix(accent, t1, 0.35),
       tool: anchors['text-secondary'],
       assistantBg,
-      assistantTop: dark ? mix(assistantBg, t1, 0.03) : mix(assistantBg, '#ffffff', 0.15),
-      assistantBorder: mix(assistantBg, accent, dark ? 0.12 : 0.14),
       userBg,
-      userTop: mix(userBg, accent, dark ? 0.06 : 0.05),
-      userBorder: mix(userBg, accent, dark ? 0.4 : 0.35),
-      shadow: dark ? '#00000066' : '#3a2a1a1f',
     },
   }
 }

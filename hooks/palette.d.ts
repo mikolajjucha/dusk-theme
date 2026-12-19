@@ -20,12 +20,7 @@ export type Look = {
     heading: Hex
     tool: Hex
     assistantBg: Hex
-    assistantTop: Hex
-    assistantBorder: Hex
     userBg: Hex
-    userTop: Hex
-    userBorder: Hex
-    shadow: Hex
   }
 }
 

@@ -51,24 +51,22 @@ const build = (minute: number, root: string, projects: readonly Project[]) => {
   const user: ThemeMessageRule = {
     color: g.text,
     backgroundColor: g.userBg,
-    borderColor: g.userBorder,
-    borderWidth: 1,
+    borderWidth: 0,
     radius,
     paddingX: 18,
     paddingY: 12,
-    shadow: { x: 0, y: 3, blur: 16, color: g.shadow },
-    fill: { gradient: { angle: 135, stops: [g.userTop, g.userBg] } },
+    // a glow in the card's own color feathers its edge
+    shadow: { x: 0, y: 0, blur: 14, color: g.userBg },
   }
   const assistant: ThemeMessageRule = {
     color: g.text,
     backgroundColor: g.assistantBg,
-    borderColor: g.assistantBorder,
-    borderWidth: 1,
+    borderWidth: 0,
     radius: radius + 2,
     paddingX: 22,
     paddingY: 16,
-    shadow: { x: 0, y: 5, blur: 22, color: g.shadow },
-    fill: { gradient: { angle: 180, stops: [{ at: 0, color: g.assistantTop }, { at: 0.35, color: g.assistantBg }, { at: 1, color: g.assistantBg }] } },
+    // a glow in the card's own color feathers its edge
+    shadow: { x: 0, y: 0, blur: 14, color: g.assistantBg },
   }
 
   const base: ThemeSetArgs = {
@@ -87,8 +85,7 @@ const build = (minute: number, root: string, projects: readonly Project[]) => {
         fontFamily: ['mono'],
         color: g.tool,
         backgroundColor: g.assistantBg,
-        borderColor: g.assistantBorder,
-        borderWidth: 1,
+        borderWidth: 0,
         radius: 12,
         paddingX: 12,
         paddingY: 4,

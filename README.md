@@ -16,9 +16,9 @@ Dusk is muted paper in the morning, warm paper by day, violet at dusk and amber 
 | 23:00 – 6:00 | **Night**: amber phosphor, like an old terminal |
 
 - **One color for the whole app.** The sidebar, the side panels and the chat share one shade.
-- **Soft, rounded messages.** Rounded panels with a faint glass sheen and a soft shadow.
+- **Soft, rounded messages.** Rounded cards without outlines, whose edges fade gently into the background.
 - **Easy on the eyes.** Monospaced type with generous line height, and body text at 9:1 contrast or better at every hour.
-- **Project accents.** Headings, the border of your own messages and code keywords take the project's color.
+- **Project accents.** Headings, a light tint on your own messages and code keywords take the project's color.
 
 Dusk draws in the Claude desktop app and the Claude mobile app. Claude Code in a terminal or an editor doesn't draw themes.
 
